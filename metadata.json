@@ -1,0 +1,6 @@
+{
+  "name": "1903 Wright Flyer — First Flight",
+  "description": "Historically accurate Babylon.js 3D scene of the 1903 Wright Flyer with Orville and Wilbur Wright at Kill Devil Hills, North Carolina, 17 December 1903.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
